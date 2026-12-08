@@ -1,0 +1,38 @@
+.home a.button[href] {
+  position: relative;
+  isolation: isolate;
+  min-height: 62px;
+  padding-inline: 1.6rem;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: #fff;
+  text-transform: none;
+  font-size: 1rem;
+  letter-spacing: 0;
+  text-shadow: 0 1px 3px #132709;
+  text-align: center;
+  max-width: 100%;
+}
+.home a.button[href]::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -4px -10px;
+  background: url("/media/home/hero-reference-leaf.webp") center / 100% 100% no-repeat;
+  transition: transform 240ms ease-out, filter 200ms ease;
+}
+.home a.button[href]::after {
+  content: "\203A";
+  margin-left: .65rem;
+  font-size: 1.45em;
+  line-height: 1;
+}
+.home a.button[href]:is(:hover,:focus-visible)::before {filter:brightness(1.1);transform:scale(1.08);}
+@media(prefers-reduced-motion:reduce) {
+  .home a.button[href]::before {transition:none;}
+  .home a.button[href]:is(:hover,:focus-visible)::before {transform:none;}
+}
+@media(max-width:760px) {
+  .home a.button[href] {min-height:52px;padding-inline:1.25rem;font-size:.9rem;}
+}

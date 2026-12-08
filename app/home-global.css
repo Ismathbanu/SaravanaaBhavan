@@ -1,0 +1,20 @@
+.home-world {background:radial-gradient(ellipse at center,#fcefcc 0%,#fff8e9 56%,#f9efdb 100%);text-align:center;color:#30311d;}
+.home-world .home-world-kicker {display:flex;align-items:center;justify-content:center;gap:clamp(.6rem,2vw,1.25rem);color:#3d4124;margin:0 auto .65rem;}
+.home-world-kicker::before,.home-world-kicker::after {content:"";width:clamp(1.5rem,7vw,5.5rem);border-top:1px solid #9d6c27;}
+.home .home-world h2 {color:#285811;margin:0 0 .5rem;}
+.home-world-intro {max-width:68ch;margin:0 auto;font:600 clamp(1.12rem,2vw,1.45rem)/1.25 var(--font-heading),Georgia,serif;}
+.home-world-art {position:relative;width:min(100%,66rem);margin:1.1rem auto .4rem;}
+.home-world-art img {display:block;width:100%;height:auto;mix-blend-mode:multiply;}
+.home-world-art svg {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;}
+.home-world-art path {fill:none;stroke:#b78632;stroke-width:2;vector-effect:non-scaling-stroke;filter:drop-shadow(0 1px 1px #432a19);}
+.home-world-pin {position:absolute;transform:translate(-50%,-50%);min-height:32px;display:grid;place-items:center;padding:.15rem .65rem;border-radius:2rem;border:1px solid #e4b658;background:#314921;color:#fff5dc;font:700 clamp(.82rem,1.6vw,1.18rem) var(--font-heading),Georgia,serif;text-transform:uppercase;}
+.home-world-canada {left:19%;top:22%;}
+.home-world-india {left:65%;top:51%;}
+.home-world-pin:hover,.home-world-pin:focus-visible {background:#1d3611;}
+.home-world-stats {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:51rem;margin:0 auto 1rem;border-bottom:1px solid #9d6c27;padding:0 0 .95rem;gap:.25rem;}
+.home-world-stats div {display:flex;flex-direction:column-reverse;}
+.home-world-stats div + div {border-left:1px solid #b98a39;}
+.home-world-stats dd {color:#285811;font:700 clamp(1.85rem,4vw,3.5rem)/1 var(--font-heading),Georgia,serif;}
+.home-world-stats dt {font-size:clamp(.72rem,1.5vw,1.02rem);}
+.home-world-directory {color:#31551c;text-decoration:underline;text-underline-offset:.22em;font-weight:700;}
+#global-presence {scroll-margin-top:7rem;}

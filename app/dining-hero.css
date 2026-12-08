@@ -1,0 +1,22 @@
+.home-hero.dining-hero { background:#f9f1e3;color:#28241f;min-height:clamp(37rem,calc(100svh - 6rem),64rem); }
+.dining-hero .home-hero-art img { object-position:70% center; }
+.dining-hero .hero-wash { background:linear-gradient(90deg,#f9f1e3 0%,#f9f1e3f2 23%,#f9f1e3db 35%,#f9f1e300 60%); }
+.dining-hero .home-hero-inner { width:min(94%,100rem);padding-block:4rem 6rem; }
+.dining-hero .home-hero-inner .eyebrow { color:#983b15;font:700 clamp(1rem,1.7vw,1.65rem)/1.2 var(--font-heading),Georgia,serif;letter-spacing:.04em; }
+.dining-hero h1 { color:#234209;font-size:clamp(3.45rem,5.5vw,6.6rem);font-weight:700;line-height:.91; }
+.dining-hero .home-hero-inner > p:not(.eyebrow) { max-width:min(42vw,41rem);font:600 clamp(1.24rem,2vw,1.95rem)/1.13 var(--font-heading),Georgia,serif; }
+.dining-hero .button { text-transform:uppercase;letter-spacing:.015em;padding:.75rem 1.2rem; }
+.dining-hero .button-outline { color:#234209;border:2px solid #234209;background:#f9f1e3cc; }
+.dining-hero .button-outline:hover { background:#234209;color:white; }
+.dining-hero .hero-scroll { color:#234209;background:#f9f1e3bd;border-color:#234209; }
+.dining-hero .hero-scroll span { border-color:currentColor; }
+.dining-hero .hero-corner { color:#a87624;border-color:currentColor; }
+@media (max-width:760px) {
+  .home-hero.dining-hero { min-height:0;align-items:end; }
+  .dining-hero .home-hero-art img { object-position:70% top; }
+  .dining-hero .hero-wash { background:linear-gradient(0deg,#f9f1e3 0%,#f9f1e3 39%,#f9f1e3ea 50%,#f9f1e300 75%); }
+  .dining-hero .home-hero-inner { width:90%;padding-block:clamp(17rem,72vw,25rem) 4.6rem; }
+  .dining-hero h1 { font-size:clamp(2.8rem,9vw,4.4rem); }
+  .dining-hero .home-hero-inner > p:not(.eyebrow) { max-width:34rem; }
+  .dining-hero .button { font-size:.83rem; }
+}

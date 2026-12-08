@@ -1,0 +1,93 @@
+.buffet-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  align-items: end;
+  min-height: clamp(34rem, 47vw, 52rem);
+  background: #2a2015;
+  color: #fff3da;
+}
+.buffet-hero > img { z-index: -3; object-fit: cover; object-position: center 50%; }
+.buffet-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  inset: auto 0 0;
+  height: 23%;
+  backdrop-filter: blur(12px);
+  mask-image: linear-gradient(to top, #000, transparent);
+}
+.buffet-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(0deg, #533511da, #261b1099 28%, transparent 67%),
+    linear-gradient(75deg, #18200ee8 0%, #1b1c0e70 34%, transparent 60%);
+}
+.buffet-hero-copy { width: min(92%, 100rem); padding-block: 5rem clamp(2.4rem, 4.5vw, 4.5rem); }
+.buffet-hero-copy .eyebrow { color: #f0c674; letter-spacing: .22em; }
+.buffet-hero h1 { color: #fff0d2; font-size: clamp(3rem, 5vw, 6rem); line-height: .93; margin: .45rem 0 .8rem; }
+.buffet-hero-copy > p:not(.eyebrow) { max-width: 42rem; font: 600 clamp(1.13rem, 1.75vw, 1.65rem)/1.22 var(--font-heading), Georgia, serif; }
+.buffet-hero .button-outline { margin-top: 1.2rem; gap: .45rem; color: #fff3da; border: 2px solid #fff3da; background: #201c165c; text-transform: uppercase; letter-spacing: .08em; }
+.buffet-hero .button-outline:hover { background: #fff3da; color: #362814; border-color: #fff3da; }
+#buffet-locations { scroll-margin-top: 7rem; }
+@media(max-width: 700px) {
+  .buffet-hero { min-height: 34rem; }
+  .buffet-hero > img { object-position: 61% center; }
+  .buffet-hero::after { background: linear-gradient(0deg, #281c10f5, #281c10c9 33%, transparent 76%); }
+  .buffet-hero-copy { padding-block: 13rem 2.5rem; }
+}
+.buffet-intro {background:#f7f0e2;padding:clamp(2.75rem,6vw,6rem) 0;}
+.buffet-intro-layout {display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;max-width:68rem;}
+.buffet-intro-photo {position:relative;height:clamp(20rem,36vw,30rem);overflow:hidden;border-radius:.35rem;}
+.buffet-intro-photo img {object-fit:cover;object-position:42% center;}
+.buffet-intro-panel {position:relative;isolation:isolate;margin:clamp(1.5rem,5vw,4.5rem) 0 0 clamp(-5rem,-6vw,-2rem);padding:clamp(1.55rem,4vw,3.4rem);overflow:hidden;border-radius:.35rem;background:linear-gradient(90deg,#151b11f4,#171d13d9),url("/media/home/buffet-hero.webp") center 45%/cover;color:#fff1d8;box-shadow:0 15px 36px #34251742;}
+.buffet-intro-panel .eyebrow {color:#e0bc79;}
+.buffet-intro-panel h2 {color:inherit;max-width:18ch;}
+.buffet-intro-panel p:not(.eyebrow) {max-width:51ch;}
+.buffet-intro-note {font-size:.88rem;color:#eddec3;}
+.buffet-intro-panel .button {margin-top:1.25rem;background:#f4e3bc;border-color:#f4e3bc;color:#203019;}
+.buffet-intro-panel .button:hover {background:#fff2d5;border-color:#fff2d5;color:#203019;}
+@media(max-width:760px){
+ .buffet-intro-layout {grid-template-columns:1fr;}
+ .buffet-intro-photo {height:clamp(14rem,60vw,22rem);margin-right:9%;}
+ .buffet-intro-panel {margin:-2rem 0 0 5%;}
+}
+.scarborough-buffet {display:grid;grid-template-columns:minmax(0,48fr) minmax(0,52fr);background:#fffdf7;scroll-margin-top:7rem;}
+.scarborough-buffet-copy {width:min(100%,41rem);justify-self:end;padding:clamp(2.4rem,5vw,5rem) clamp(1.25rem,5vw,5rem);}
+.scarborough-buffet-copy h2 {color:#284024;max-width:16ch;}
+.scarborough-buffet-copy>.eyebrow {color:#845116;}
+.scarborough-buffet-copy>p:not(.eyebrow) {max-width:44ch;}
+.scarborough-feature {display:grid;grid-template-columns:clamp(50px,6vw,96px) minmax(0,1fr);gap:clamp(.75rem,2vw,1.75rem);margin-top:clamp(1.55rem,3vw,2.8rem);}
+.scarborough-feature img {width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;}
+.scarborough-buffet-photo {position:relative;min-height:24rem;background:#4b3926;}
+.scarborough-buffet-photo img {object-fit:cover;object-position:center;}
+@media(max-width:760px) {
+  .scarborough-buffet {grid-template-columns:1fr;}
+  .scarborough-buffet-copy {width:100%;justify-self:auto;}
+  .scarborough-buffet-photo {min-height:clamp(16rem,65vw,25rem);}
+}
+
+.scarborough-hours {align-items:center;margin-top:1.15rem;}
+
+.scarborough-time {color:#30462c;font:700 clamp(1.55rem,2.3vw,2.4rem)/1.05 var(--font-heading),Georgia,serif;margin:0 0 .3rem;}
+.scarborough-buffet-copy > .scarborough-menu-copy {max-width:unset;margin-top:1.4rem;padding-top:1.15rem;border-top:1px solid #d0bb97;line-height:1.75;}
+
+.buffet-moment {
+  display:grid;
+  place-items:center;
+  min-height:clamp(19rem,35vw,30rem);
+  padding:3rem 0;
+  background:#30251a url("/media/home/buffet-weekend-banner.webp") center / cover no-repeat fixed;
+  color:#fff4e0;
+  text-align:center;
+}
+.buffet-moment-copy {text-shadow:0 1px 4px #17100c,0 2px 12px #17100c;}
+.buffet-moment-copy .eyebrow {color:#f1cd8c;}
+.buffet-moment-copy h2 {color:inherit;}
+.buffet-moment-copy > p:last-child {max-width:48ch;margin-inline:auto;}
+@media (prefers-reduced-motion: reduce) {
+  .buffet-moment {background-attachment:scroll;}
+}

@@ -1,0 +1,62 @@
+.about-promise {padding:clamp(2rem,4vw,3.75rem) 0;background:radial-gradient(ellipse at top,#fcf1de,#f1e1c6);color:#253a20;}
+.about-promise .container,.about-services-editorial .container {max-width:64rem;}
+.about-promise h2,.about-services-editorial h2 {color:#244329;text-align:center;}
+.promise-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,3vw,2.5rem);margin:1rem 0;}
+.promise-grid article .eyebrow,.promise-objective-title {color:#963d27;}
+.promise-grid h3 {font-size:clamp(1.55rem,2.6vw,2.15rem);margin:.3rem 0 .5rem;}
+.promise-grid p {max-width:28ch;}
+.about-promise .promise-objective-title {display:flex;align-items:center;gap:1rem;font-family:inherit;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;}
+.promise-objective-title::before,.promise-objective-title::after {content:"";flex:1;border-top:1px solid #ba8a52;}
+.promise-objectives {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;gap:1.2rem;margin-top:.65rem;}
+.promise-objectives h4 {font:700 1.3rem/1.15 var(--font-heading),Georgia,serif;margin:0 0 .25rem;}
+.promise-objectives p {font-size:.9rem;margin:auto;max-width:30ch;}
+.about-services-editorial {padding:clamp(2rem,4vw,3.5rem) 0;background:#fffaeb;}
+.about-services-editorial .about-card-grid {margin-top:1.4rem;}
+.about-services-editorial .about-service-card {min-height:clamp(16rem,27vw,24rem);grid-row:auto;grid-template-rows:1fr auto;}
+.about-services-editorial .about-service-card>div {grid-row:2;grid-template-rows:auto auto;min-height:0;text-align:center;padding:.65rem;background:#26351eea;border-color:#ceac63;}
+.about-services-editorial .about-service-card h3 {margin:0 0 .3rem;padding:0;border:0;}
+.about-feast {min-height:clamp(23rem,40vw,34rem);padding:clamp(2.1rem,5vw,4.5rem) 0 7rem;}
+.about-feast::after {background:linear-gradient(#201309d9 0%,#201309b0 58%,#20130920);}
+.about-feast h2 {max-width:24ch;}
+.about-feast p {max-width:53ch;margin:auto;}
+@media(max-width:620px){
+ .promise-grid {grid-template-columns:1fr 1fr;align-items:start;gap:1rem;}
+ .promise-plate {grid-column:1/-1;grid-row:1;}
+ .promise-objectives {grid-template-columns:1fr;gap:.85rem;}
+}
+.promise-plate {text-align:center;}
+.promise-meal-stage {position:relative;width:min(100%,18rem);aspect-ratio:1;margin:auto;overflow:hidden;border-radius:50%;isolation:isolate;box-shadow:0 12px 20px #3b241c33;}
+.promise-meal-final {object-fit:cover;}
+.promise-meal-build {display:none;position:absolute;inset:0;overflow:hidden;border-radius:50%;background:#eee1cb;}
+.promise-steel {position:absolute;inset:4%;border-radius:50%;background:radial-gradient(ellipse at 40% 34%,#f9faf8,#b7bbb5 71%,#f9faf3 74%,#92948c 79%,#eaece7 83%,#8b8d86);box-shadow:inset 0 0 0 2px #f8f8f2,0 3px 6px #29231e70;}
+.promise-banana-leaf {position:absolute;inset:11% 11% 12%;border-radius:48% 47% 43% 45%;background:linear-gradient(110deg,#1f490e22,#182c10a0),url("/media/home/leaf.webp") center/cover;opacity:0;}
+.promise-food {position:absolute;inset:0;background:url("/media/home/about-promise.webp") center/cover no-repeat;opacity:0;}
+.promise-food-chutney {clip-path:ellipse(13% 13% at 24% 26%);--food-at:.8s;}
+.promise-food-dal {clip-path:ellipse(13% 12% at 43% 19%);--food-at:1.04s;}
+.promise-food-sambar {clip-path:ellipse(13% 13% at 66% 22%);--food-at:1.28s;}
+.promise-food-curd {clip-path:ellipse(12% 13% at 81% 55%);--food-at:1.52s;}
+.promise-food-pickle {clip-path:ellipse(10% 10% at 70% 66%);--food-at:1.76s;}
+.promise-food-appalam {clip-path:ellipse(17% 19% at 27% 67%);--food-at:2s;}
+.promise-food-poriyal {clip-path:ellipse(13% 12% at 21% 43%);--food-at:2.24s;}
+.promise-food-rice {clip-path:ellipse(20% 19% at 55% 49%);--food-at:2.5s;}
+@media(prefers-reduced-motion:no-preference){
+ .promise-plate:is([data-meal=waiting],[data-meal=playing]) .promise-meal-build {display:block;}
+ .promise-plate[data-meal=playing] .promise-banana-leaf {animation:promise-reveal 400ms ease-out 400ms both;}
+ .promise-plate[data-meal=playing] .promise-food {animation:promise-reveal 220ms ease-out var(--food-at) both;}
+ .promise-plate[data-meal=playing] .promise-meal-build {animation:promise-finish 500ms ease-out 2.5s both;}
+}
+@media(max-width:760px){
+ .promise-grid {grid-template-columns:1fr 1fr;align-items:start;}
+ .promise-plate {grid-column:1/-1;grid-row:1;}
+ .promise-meal-stage {width:min(52vw,13rem);}
+}
+@keyframes promise-reveal {from{opacity:0}to{opacity:1}}
+@keyframes promise-finish {from{opacity:1}to{opacity:0}}
+@media (prefers-reduced-motion: no-preference) {
+  .promise-plate[data-meal="playing"] .promise-meal-final {
+    animation: promise-plate-turn 60s linear 3s infinite;
+  }
+}
+@keyframes promise-plate-turn {
+  to { transform: rotate(360deg); }
+}
