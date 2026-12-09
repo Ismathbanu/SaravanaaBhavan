@@ -7,14 +7,13 @@ import { GlobalPresence } from "../components/global-presence";
 import "./home-global.css";
 import { InteriorCarousel } from "../components/interior-carousel";
 import "./global-flavours.css";
-import { HomeMotion, SignatureDishes } from "../components/home-interactions";
+import { SignatureDishes } from "../components/home-interactions";
 import { branches } from "../content/branches";
 import { RestaurantFilms } from "../components/restaurant-films";
 import "./home.css";
 import "./home-refinements.css";
 import "./catering-celebration.css";
 import "./dining-hero.css";
-import "./home-leaf-buttons.css";
 
 const media = "/media/home/";
 const occasions = [
@@ -41,8 +40,7 @@ export default function Home() {
   const { props: desktopHero } = getImageProps({ ...heroProps, src: media + "dining-hero.webp", fetchPriority: "high" });
   const { props: mobileHero } = getImageProps({ ...heroProps, src: media + "dining-hero-mobile.webp" });
   return <div className="home">
-    <HomeMotion />
-    <section className="home-hero dining-hero" aria-labelledby="hero-heading">
+    <section className="home-hero dining-hero page-hero" aria-labelledby="hero-heading">
       <div className="home-hero-art">
         <picture><source media="(max-width: 760px)" srcSet={mobileHero.srcSet} sizes="100vw" /><img {...desktopHero} loading="eager" /></picture>
       </div>

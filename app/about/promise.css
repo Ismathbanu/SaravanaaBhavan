@@ -1,5 +1,4 @@
 .about-promise {padding:clamp(2rem,4vw,3.75rem) 0;background:radial-gradient(ellipse at top,#fcf1de,#f1e1c6);color:#253a20;}
-.about-promise .container,.about-services-editorial .container {max-width:64rem;}
 .about-promise h2,.about-services-editorial h2 {color:#244329;text-align:center;}
 .promise-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,3vw,2.5rem);margin:1rem 0;}
 .promise-grid article .eyebrow,.promise-objective-title {color:#963d27;}

@@ -9,7 +9,10 @@ export function Gallery({ photos }: { photos: Photo[] }) {
   const [category, setCategory] = useState("All");
   const [index, setIndex] = useState(0);
   const dialog = useRef<HTMLDialogElement>(null);
-  const categories = ["All", ...new Set(photos.map(photo => photo.category))];
+  const available = new Set(photos.map(photo => photo.category));
+  const preferredOrder = ["Food", "Restaurant", "Buffet", "Catering"];
+  const categories = ["All", ...preferredOrder.filter(item => available.has(item)),
+    ...[...available].filter(item => !preferredOrder.includes(item))];
   const filtered = photos.filter(photo => category === "All" || photo.category === category);
   const active = filtered[index];
   const step = (by: number) => setIndex(current => (current + by + filtered.length) % filtered.length);
@@ -18,8 +21,8 @@ export function Gallery({ photos }: { photos: Photo[] }) {
     <div className="actions filters" aria-label="Gallery categories">
       {categories.map(item => <button key={item} aria-pressed={category === item} onClick={() => { setIndex(0); setCategory(item); }}>{item}</button>)}
     </div>
-    <div className="photo-grid">{filtered.map((photo, photoIndex) => <button key={photo.src} className="photo" onClick={() => { setIndex(photoIndex); dialog.current?.showModal(); }}>
-      <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 760px) 100vw, 33vw" />
+    <div className="photo-grid" data-layout={category === "All" ? "mosaic" : "filtered"}>{filtered.map((photo, photoIndex) => <button key={photo.src} className="photo" onClick={() => { setIndex(photoIndex); dialog.current?.showModal(); }}>
+      <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 760px) 100vw, 55vw" />
     </button>)}</div>
     <dialog ref={dialog} className="lightbox" aria-label="Gallery photo" onKeyDown={event => {
       if (event.key === "ArrowLeft") step(-1);

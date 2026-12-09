@@ -1,5 +1,4 @@
 import { PromisePlate } from "../../components/promise-plate";
-import { HomeMotion } from "../../components/home-interactions";
 import Image from "next/image";
 import Link from "next/link";
 import { GlobalPresence } from "../../components/global-presence";
@@ -24,8 +23,8 @@ const services = [
 ];
 
 export default function Page() {
-  return <div className="about-page"><HomeMotion />
-    <section className="about-hero">
+  return <div className="about-page">
+    <section className="about-hero page-hero">
       <Image src="/media/home/about-heritage-hero.webp" alt="Sambar being served from a brass ladle onto a South Indian banana-leaf meal" fill sizes="100vw" preload />
       <div className="container about-hero-copy">
         <nav className="about-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">About Us</span></nav>
@@ -76,7 +75,7 @@ export default function Page() {
     <section className="about-closing about-feast">
       <Image src="/media/home/about-feast.webp" alt="" fill sizes="100vw" />
       <div className="container"><h2>Experience Authentic Indian Vegetarian Cuisine</h2><p>Whether you’re dining with family, meeting friends or celebrating a special occasion, enjoy good food and warm hospitality with us.</p>
-        <div className="actions"><Action href="/menu">Explore Our Menu</Action><Action href={finder} subtle>Find a Restaurant</Action></div>
+        <div className="actions"><Action href={finder} subtle>Find a Restaurant</Action></div>
       </div>
     </section>
   </div>;

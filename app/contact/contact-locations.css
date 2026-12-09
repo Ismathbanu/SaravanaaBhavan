@@ -1,0 +1,40 @@
+.contact-locations { background: var(--surface-warm); }
+.contact-locations-intro { max-width: 40rem; margin: 0 auto 1.5rem; text-align: center; }
+.contact-locations-intro h2 { color: #173523; margin-block: .35rem .7rem; }
+.contact-locations-intro h2 span { color: #8b652c; }
+.contact-location-layout { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(1rem, 3vw, 2.5rem); align-items: start; }
+.contact-location-photo { position: relative; overflow: hidden; min-height: clamp(29rem, 42vw, 36rem); margin: 0; border-radius: .5rem; background: #38251b; }
+.contact-location-photo img, .contact-dining-banner img { object-fit: cover; }
+.contact-location-photo img { object-position: 43% center; }
+.contact-location-list { max-height: clamp(29rem, 42vw, 36rem); overflow: auto; scrollbar-color: #956d31 #eee4d1; padding-inline: .15rem .65rem; }
+.contact-branch-card { margin-bottom: .85rem; padding: 1.1rem; border: 1px solid #d8c4a1; border-inline-start: 4px solid #d8c4a1; border-radius: .4rem; background: #fffdfa; }
+.contact-branch-card h3 { margin: 0 0 .45rem; }
+.contact-branch-card address { font-style: normal; }
+.contact-branch-card .hours { margin-block: .55rem .75rem; }
+.contact-branch-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .75rem; }
+.contact-branch-actions a { display: inline-flex; align-items: center; min-height: 44px; color: #173523; text-decoration: underline; text-underline-offset: .17em; }
+.contact-branch-actions a:first-child { background: #244b32; color: #fff5e5; border-radius: 999px; padding: .4rem .95rem; text-decoration: none; }
+.contact-locations :focus-visible { outline: 2px solid #8b652c; outline-offset: 3px; }
+.contact-dining-banner { position: relative; min-height: clamp(14rem, 31vw, 30rem); background: #38251b; }
+.contact-dining-banner img { object-position: center 52%; }
+@media (max-width: 760px) {
+  .contact-location-layout { grid-template-columns: 1fr; }
+  .contact-location-photo { min-height: clamp(17rem, 62vw, 25rem); }
+  .contact-location-list { max-height: none; overflow: visible; padding: 0; }
+}
+
+.contact-enquiry-layout { align-items: start; }
+.contact-enquiry-photo {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  margin-top: 1.5rem;
+  border-radius: .5rem;
+  background: #38251b;
+}
+.contact-enquiry-photo img { object-fit: cover; }
+
+@media (max-width: 900px) {
+  .contact-enquiry-layout { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+  .contact-enquiry-photo { aspect-ratio: 16 / 9; }
+}

@@ -1,0 +1,932 @@
+{
+  "scarborough": [
+    {
+      "name": "Full day Appetizer",
+      "dishes": [
+        "Rasam",
+        "Idly (2 Pcs)",
+        "Sambar Idly (2 Pcs)",
+        "Idly (1) Vada (2) Combo",
+        "Rasa Vada (2 Pcs)",
+        "Rava Kichadi",
+        "Curd Vada (Salty)",
+        "Curd Vada (Sweet)",
+        "Idly (2) Vada (1) Combo",
+        "Ghee Pongal – Vada (1) Combo",
+        "Mini Idly (14 Pcs)",
+        "Rasa Mini Idly",
+        "Sambar Vada (2 Pcs)",
+        "Sweet Mini Idly",
+        "Medhu Vada (4 Pcs)"
+      ]
+    },
+    {
+      "name": "Dosa",
+      "dishes": [
+        "Plain Dosa",
+        "Masala Dosa",
+        "Paper Dosa",
+        "Paper Masala Dosa",
+        "Ghee Paper Dosa",
+        "Podi Ghee Paper Dosa",
+        "Ghee Paper Masala Dosa",
+        "Paneer Dosa",
+        "Mysore Masala Dosa",
+        "Chole Masala Dosa",
+        "Mysore Dosa",
+        "Upma Dosa",
+        "Butter Dosa",
+        "Kara Dosa",
+        "Kara Masala Dosa",
+        "Cheese Dosa",
+        "Cheese Masala Dosa",
+        "Cheese Kara Dosa",
+        "Cheese Kara Masala Dosa",
+        "Podi Cheese Masala Dosa",
+        "Kal Dosa",
+        "Rava Dosa",
+        "Dry Fruit Rava Masala Dosa",
+        "Dry Fruit Rava Dosa",
+        "Butter Masala Dosa",
+        "Butter Paper Dosa",
+        "Butter Paper Masala Dosa",
+        "Onion Dosa",
+        "Onion Masala Dosa",
+        "Podi Dosa",
+        "Podi Masala Dosa",
+        "Podi Kara Dosa",
+        "Chocolate Dosa",
+        "Butter Cone Dosa",
+        "Coriander Masala Dosa",
+        "Ghee Rava Dosa",
+        "Rava Masala Dosa",
+        "Onion Rava Dosa",
+        "Onion Rava Masala Dosa",
+        "Onion Rava Paneer Dosa",
+        "Onion Rava Paneer Masala Dosa",
+        "Onion Rava Kara Masala Dosa"
+      ]
+    },
+    {
+      "name": "Tandoori / North Indian Curries",
+      "dishes": [
+        "Paneer Butter Masala",
+        "Kadaai Paneer",
+        "Mutter Paneer",
+        "Palak Paneer",
+        "Baingan Bharta",
+        "Aloo Gobi Masala",
+        "Aloo Gobi Fry",
+        "Aloo Capsicum Masala",
+        "Chilli Mushroom",
+        "Paneer Mushroom Fry",
+        "Paneer Gobi Fry",
+        "Palak",
+        "Dhal Butter Fry",
+        "Malai Kofta",
+        "Vegetable Kofta",
+        "Chilli Gobi Fry",
+        "Gobi Manchurian Dry",
+        "Fried Mushroom Dry",
+        "Paneer Manchurian Dry",
+        "Gobi 65",
+        "Aloo Palak",
+        "Aloo Pepper Fry",
+        "Gobi Mutter",
+        "Gobi Masala",
+        "Vegetable Butter Masala",
+        "Palak Mutter"
+      ],
+      "note": "Served after 6:00 PM"
+    },
+    {
+      "name": "Dinner Appetizer",
+      "dishes": [
+        "Tasty Bites",
+        "Podi Idly (14pcs)",
+        "Potato Bajji (4)",
+        "Onion Bajji (4)",
+        "Potato Bonda(3)",
+        "Chilli Bajji (2)",
+        "Plaintain Bajji (3)",
+        "Pav Bhajji (Fri – Sun)"
+      ],
+      "note": "Served after 6:00 PM"
+    },
+    {
+      "name": "Rice Harvest",
+      "dishes": [
+        "Vegetable Biriyani",
+        "Paneer Biriyani",
+        "Mushroom Biriyani",
+        "Peas Pulao",
+        "Cashewnut Pulao",
+        "Vegetable Pulao",
+        "Paneer Pulao",
+        "Mushroom Pulao",
+        "Jeera Pulao"
+      ]
+    },
+    {
+      "name": "Utthapams",
+      "dishes": [
+        "Plain Utthapam",
+        "Onion Utthapam",
+        "Onion Chilli Utthapam",
+        "Tomato Onion Utthapam",
+        "Tomato Onion Chilli Utthapam",
+        "Podi Vegetable Utthapam",
+        "Podi Onion Chilli Utthapam",
+        "Chilli Cheese Utthapam",
+        "Chocolate Utthapam",
+        "Paneer Utthapam"
+      ]
+    },
+    {
+      "name": "Weekend Special Dosa",
+      "dishes": [
+        "Chilli Mushroom Dosa",
+        "Vegetable Dosa",
+        "Palak Paneer Dosa",
+        "Pav Bhajji Dosa",
+        "Cauliflower Roast Dosa",
+        "Mint Masala Dosa"
+      ]
+    },
+    {
+      "name": "Lunch Specials",
+      "dishes": [
+        "Saravanaa Special Meals (Thali)",
+        "Saravanaa Special Meals Combo",
+        "Mini Tiffn (No substitution available)",
+        "Quick Meal"
+      ]
+    },
+    {
+      "name": "Dinner Special",
+      "dishes": [
+        "Mix Veg.Kothu Parotta",
+        "Kaima Idly",
+        "Adai Avial (Friday to Sunday)"
+      ]
+    },
+    {
+      "name": "Rice Corner",
+      "dishes": [
+        "bisibelabath (sambar rice)",
+        "baglabath (yogurt rice)",
+        "special rice of day",
+        "ghee pongal"
+      ]
+    },
+    {
+      "name": "Sweet Corner",
+      "dishes": [
+        "Gulab Jamun (2pcs)",
+        "Gajar Halwa",
+        "Rasamalai (2pcs)",
+        "Rava Kesari",
+        "Payasam",
+        "Kulfi (flavoured frozen yogurt)",
+        "Ice Cream (vanilla) with Jamun"
+      ]
+    },
+    {
+      "name": "Kids Meal",
+      "dishes": [
+        "Kids Meal"
+      ]
+    },
+    {
+      "name": "Bread Corner",
+      "dishes": [
+        "Chappathi",
+        "Parotta",
+        "Poori",
+        "Channa Bhatura",
+        "Quick Bytes"
+      ]
+    },
+    {
+      "name": "Clay Pot",
+      "dishes": [
+        "Plain Naan",
+        "Garlic Naan",
+        "Stuffed Naan",
+        "Butter Naan",
+        "Paneer Naan",
+        "Plain Kulcha",
+        "Onion Kulcha",
+        "Pudina Paratha",
+        "Tandoor Paratha",
+        "Stuffed Paratha",
+        "Methi Paratha",
+        "Tandoori Roti",
+        "Stuffed Kulcha",
+        "Bullet Naan"
+      ]
+    },
+    {
+      "name": "Beverages",
+      "dishes": [
+        "Special Madras Coffee",
+        "Special Chai",
+        "Salt Lassi",
+        "Mango Juice",
+        "Water (Bottle)",
+        "Masala Milk",
+        "Sweet Lassi",
+        "Mango Lassi",
+        "Soft Drinks (Pop)",
+        "Butter Milk"
+      ]
+    }
+  ],
+  "mississauga": [
+    {
+      "name": "Full day Appetizer",
+      "dishes": [
+        "Rasam",
+        "Idly (2 Pcs)",
+        "Sambar Idly (2 Pcs)",
+        "Idly (1) Vada (2) Combo",
+        "Rasa Vada (2 Pcs)",
+        "Rava Kichadi",
+        "Curd Vada (Salty)",
+        "Curd Vada (Sweet)",
+        "Idly (2) Vada (1) Combo",
+        "Ghee Pongal – Vada (1) Combo",
+        "Mini Idly (14 Pcs)",
+        "Rasa Mini Idly",
+        "Sambar Vada (2 Pcs)",
+        "Sweet Mini Idly",
+        "Medhu Vada (4 Pcs)"
+      ]
+    },
+    {
+      "name": "Dosa",
+      "dishes": [
+        "Plain Dosa",
+        "Masala Dosa",
+        "Paper Dosa",
+        "Paper Masala Dosa",
+        "Ghee Paper Dosa",
+        "Podi Ghee Paper Dosa",
+        "Ghee Paper Masala Dosa",
+        "Paneer Dosa",
+        "Mysore Masala Dosa",
+        "Chole Masala Dosa",
+        "Mysore Dosa",
+        "Upma Dosa",
+        "Butter Dosa",
+        "Kara Dosa",
+        "Kara Masala Dosa",
+        "Cheese Dosa",
+        "Cheese Masala Dosa",
+        "Cheese Kara Dosa",
+        "Cheese Kara Masala Dosa",
+        "Podi Cheese Masala Dosa",
+        "Kal Dosa",
+        "Rava Dosa",
+        "Dry Fruit Rava Masala Dosa",
+        "Dry Fruit Rava Dosa",
+        "Butter Masala Dosa",
+        "Butter Paper Dosa",
+        "Butter Paper Masala Dosa",
+        "Onion Dosa",
+        "Onion Masala Dosa",
+        "Podi Dosa",
+        "Podi Masala Dosa",
+        "Podi Kara Dosa",
+        "Chocolate Dosa",
+        "Butter Cone Dosa",
+        "Coriander Masala Dosa",
+        "Ghee Rava Dosa",
+        "Rava Masala Dosa",
+        "Onion Rava Dosa",
+        "Onion Rava Masala Dosa",
+        "Onion Rava Paneer Dosa",
+        "Onion Rava Paneer Masala Dosa",
+        "Onion Rava Kara Masala Dosa"
+      ]
+    },
+    {
+      "name": "Tandoori / North Indian Curries",
+      "dishes": [
+        "Paneer Butter Masala",
+        "Kadaai Paneer",
+        "Mutter Paneer",
+        "Palak Paneer",
+        "Baingan Bharta",
+        "Aloo Gobi Masala",
+        "Aloo Gobi Fry",
+        "Aloo Capsicum Masala",
+        "Chilli Mushroom",
+        "Paneer Mushroom Fry",
+        "Paneer Gobi Fry",
+        "Palak",
+        "Dhal Butter Fry",
+        "Malai Kofta",
+        "Vegetable Kofta",
+        "Chilli Gobi Fry",
+        "Gobi Manchurian Dry",
+        "Fried Mushroom Dry",
+        "Paneer Manchurian Dry",
+        "Gobi 65",
+        "Aloo Palak",
+        "Aloo Pepper Fry",
+        "Gobi Mutter",
+        "Gobi Masala",
+        "Vegetable Butter Masala",
+        "Palak Mutter"
+      ],
+      "note": "Served after 6:00 PM"
+    },
+    {
+      "name": "Dinner Appetizer",
+      "dishes": [
+        "Tasty Bites",
+        "Podi Idly (14pcs)",
+        "Potato Bajji (4)",
+        "Onion Bajji (4)",
+        "Potato Bonda(3)",
+        "Chilli Bajji (2)",
+        "Plaintain Bajji (3)",
+        "Pav Bhajji (Fri – Sun)"
+      ],
+      "note": "Served after 6:00 PM"
+    },
+    {
+      "name": "Rice Harvest",
+      "dishes": [
+        "Vegetable Biriyani",
+        "Paneer Biriyani",
+        "Mushroom Biriyani",
+        "Peas Pulao",
+        "Cashewnut Pulao",
+        "Vegetable Pulao",
+        "Paneer Pulao",
+        "Mushroom Pulao",
+        "Jeera Pulao"
+      ]
+    },
+    {
+      "name": "Utthapams",
+      "dishes": [
+        "Plain Utthapam",
+        "Onion Utthapam",
+        "Onion Chilli Utthapam",
+        "Tomato Onion Utthapam",
+        "Tomato Onion Chilli Utthapam",
+        "Podi Vegetable Utthapam",
+        "Podi Onion Chilli Utthapam",
+        "Chilli Cheese Utthapam",
+        "Chocolate Utthapam",
+        "Paneer Utthapam"
+      ]
+    },
+    {
+      "name": "Weekend Special Dosa",
+      "dishes": [
+        "Chilli Mushroom Dosa",
+        "Vegetable Dosa",
+        "Palak Paneer Dosa",
+        "Pav Bhajji Dosa",
+        "Cauliflower Roast Dosa",
+        "Mint Masala Dosa"
+      ]
+    },
+    {
+      "name": "Lunch Specials",
+      "dishes": [
+        "Saravanaa Special Meals (Thali)",
+        "Saravanaa Special Meals Combo",
+        "Mini Tiffn (No substitution available)",
+        "Quick Meal"
+      ]
+    },
+    {
+      "name": "Dinner Special",
+      "dishes": [
+        "Mix Veg.Kothu Parotta",
+        "Kaima Idly",
+        "Adai Avial (Friday to Sunday)"
+      ]
+    },
+    {
+      "name": "Rice Corner",
+      "dishes": [
+        "bisibelabath (sambar rice)",
+        "baglabath (yogurt rice)",
+        "special rice of day",
+        "ghee pongal"
+      ]
+    },
+    {
+      "name": "Sweet Corner",
+      "dishes": [
+        "Gulab Jamun (2pcs)",
+        "Gajar Halwa",
+        "Rasamalai (2pcs)",
+        "Rava Kesari",
+        "Payasam",
+        "Kulfi (flavoured frozen yogurt)",
+        "Ice Cream (vanilla) with Jamun"
+      ]
+    },
+    {
+      "name": "Kids Meal",
+      "dishes": [
+        "Kids Meal"
+      ]
+    },
+    {
+      "name": "Bread Corner",
+      "dishes": [
+        "Chappathi",
+        "Parotta",
+        "Poori",
+        "Channa Bhatura",
+        "Quick Bytes"
+      ]
+    },
+    {
+      "name": "Clay Pot",
+      "dishes": [
+        "Plain Naan",
+        "Garlic Naan",
+        "Stuffed Naan",
+        "Butter Naan",
+        "Paneer Naan",
+        "Plain Kulcha",
+        "Onion Kulcha",
+        "Pudina Paratha",
+        "Tandoor Paratha",
+        "Stuffed Paratha",
+        "Methi Paratha",
+        "Tandoori Roti",
+        "Stuffed Kulcha",
+        "Bullet Naan"
+      ]
+    },
+    {
+      "name": "Beverages",
+      "dishes": [
+        "Special Madras Coffee",
+        "Special Chai",
+        "Salt Lassi",
+        "Mango Juice",
+        "Water (Bottle)",
+        "Masala Milk",
+        "Sweet Lassi",
+        "Mango Lassi",
+        "Soft Drinks (Pop)",
+        "Butter Milk"
+      ]
+    }
+  ],
+  "brampton": [
+    {
+      "name": "Classic Appetizers",
+      "dishes": [
+        "Idly (2Pcs)",
+        "Sambar Idly (2 Pcs)",
+        "Idly (1) Vada (2) Combo",
+        "Idly (2) Vada (1) Combo",
+        "Mini Idly (14 Pcs)",
+        "Sweet Mini Idly",
+        "Rasa Mini Idly",
+        "Medhu Vada (4 Pcs)",
+        "Sambar Vada (2 Pcs)",
+        "Rasa Vada (2 Pcs)",
+        "Curd Vada (Salt)",
+        "Curd Vada (Sweet)",
+        "Rava Kichadi",
+        "Ghee Pongal",
+        "Ghee Pongal – Vada (1) Combo",
+        "Rasam",
+        "Soup of the Day"
+      ]
+    },
+    {
+      "name": "Special Appetizers",
+      "dishes": [
+        "Tasty Bites",
+        "Podi Idly (14 Pcs)",
+        "Potato Bonda (2 Pcs)",
+        "Pav Bhaji",
+        "Potato Bajji (4 Pcs)",
+        "Chilli Bajji (4 Pcs)",
+        "Onion Bajji (4 Pcs)",
+        "Plantain Bajji (4 Pcs)",
+        "Samosa"
+      ]
+    },
+    {
+      "name": "Indo-Chinese Starters",
+      "dishes": [
+        "Spring Roll",
+        "Fried Mushroom",
+        "Gobi – 65",
+        "Paneer – 65",
+        "Cauliflower Manchurian",
+        "Mushroom Manchurian",
+        "Chilli Vegetable Fry",
+        "Veg. Hot Garlic",
+        "Fried Chilli Vegetable",
+        "Vegetable Manchurian",
+        "Chilli Paneer Fry",
+        "Chilli Cauliflower Fry",
+        "Chilli Mushroom Fry",
+        "Paneer Manchurian"
+      ]
+    },
+    {
+      "name": "Dosa",
+      "dishes": [
+        "Plain Dosa",
+        "Masala Dosa",
+        "Paper Dosa",
+        "Paper Masala Dosa",
+        "Ghee Paper Dosa",
+        "Podi Ghee Paper Dosa",
+        "Ghee Paper Masala Dosa",
+        "Paneer Dosa",
+        "Mysore Masala Dosa",
+        "Chole Masala Dosa",
+        "Mysore Dosa",
+        "Upma Dosa",
+        "Butter Dosa",
+        "Kara Dosa",
+        "Kara Masala Dosa",
+        "Cheese Dosa",
+        "Cheese Masala Dosa",
+        "Cheese Kara Dosa",
+        "Cheese Kara Masala Dosa",
+        "Podi Cheese Masala Dosa",
+        "Kal Dosa",
+        "Rava Dosa",
+        "Dry Fruit Rava Masala Dosa",
+        "Dry Fruit Rava Dosa",
+        "Butter Masala Dosa",
+        "Butter Paper Dosa",
+        "Butter Paper Masala Dosa",
+        "Onion Dosa",
+        "Onion Masala Dosa",
+        "Podi Dosa",
+        "Podi Masala Dosa",
+        "Podi Kara Dosa",
+        "Chocolate Dosa",
+        "Butter Cone Dosa",
+        "Coriander Masala Dosa",
+        "Ghee Rava Dosa",
+        "Rava Masala Dosa",
+        "Onion Rava Dosa",
+        "Onion Rava Masala Dosa",
+        "Onion Rava Paneer Dosa",
+        "Onion Rava Paneer Masala Dosa",
+        "Onion Rava Kara Masala Dosa"
+      ]
+    },
+    {
+      "name": "Utthapams",
+      "dishes": [
+        "Plain Utthapam",
+        "Onion Utthapam",
+        "Onion Chilli Utthapam",
+        "Tomato Onion Utthapam",
+        "Tomato Onion Chilli Utthapam",
+        "Podi Vegetable Utthapam",
+        "Podi Onion Chilli Utthapam",
+        "Chilli Cheese Utthapam",
+        "Chocolate Utthapam",
+        "Paneer Utthapam"
+      ]
+    },
+    {
+      "name": "Bread Corner",
+      "dishes": [
+        "Chappathi",
+        "Parotta",
+        "Poori",
+        "Quick Bytes"
+      ]
+    },
+    {
+      "name": "Signature",
+      "dishes": [
+        "Saravanaa Special Meals (Thali)",
+        "Mini Tiffin",
+        "Mix Veg. Kothu Parotta",
+        "Kaima Idly",
+        "ChiIli Parotta",
+        "Quick Lunch",
+        "Channa Bhatura",
+        "Adai Avial"
+      ]
+    },
+    {
+      "name": "Kids Corner",
+      "dishes": [
+        "Kids Meal",
+        "French Fries",
+        "Butter Cone Dosa",
+        "Rocket Roast Dosa"
+      ]
+    },
+    {
+      "name": "Rice Harvest",
+      "dishes": [
+        "Vegetable Biriyani",
+        "Paneer Biriyani",
+        "Mushroom Biriyani",
+        "Vegetable Pulao",
+        "Paneer Pulao",
+        "Plain Basmati Rice",
+        "Ghee Basmati Rice",
+        "Mushroom Pulao",
+        "Jeera Pulao",
+        "Peas Pulao",
+        "Cashewnut Pulao",
+        "Kashmiri Pulao",
+        "Vegetable Fried Rice",
+        "Paneer Fried Rice",
+        "Mushroom Fried Rice",
+        "Schezwan Fried Rice",
+        "Hakka Fried Rice"
+      ]
+    },
+    {
+      "name": "Rice Corner",
+      "dishes": [
+        "Bisibelabath (sambar rice)",
+        "Bagalabath (Yogurt Rice)",
+        "Special Rice"
+      ]
+    },
+    {
+      "name": "Sweet Corner",
+      "dishes": [
+        "Gulab Jamun (2pcs)",
+        "Gajar Halwa",
+        "Rasamalai (2pcs)",
+        "Rava Kesari",
+        "Payasam",
+        "Kulfi (flavoured frozen yogurt)",
+        "Ice Cream (vanilla) with Jamun",
+        "Assorted Barfi Mithai (11b)"
+      ]
+    },
+    {
+      "name": "Beverages",
+      "dishes": [
+        "Special Madras Coffee",
+        "Special Chai",
+        "Salt Lassi",
+        "Mango Juice",
+        "Water (Bottle)",
+        "Masala Milk",
+        "Sweet Lassi",
+        "Mango Lassi",
+        "Soft Drinks (Pop)",
+        "Butter Milk",
+        "Mango Milkshake",
+        "Strawberry Mojito",
+        "Blueberry Mojito"
+      ]
+    }
+  ],
+  "delta": [
+    {
+      "name": "Soups",
+      "dishes": [
+        "Rasam"
+      ]
+    },
+    {
+      "name": "Appetizer",
+      "dishes": [
+        "Idly (2 Pcs)",
+        "Mini Idly (14 Pcs)",
+        "Rasa Mini Idly",
+        "Sweet Mini Idly"
+      ]
+    },
+    {
+      "name": "Vada Corner",
+      "dishes": [
+        "Idly (1) Vada (2) Combo",
+        "Rasa Vada (2 Pcs)",
+        "Rava Kichadi",
+        "Curd Vada (Salt)",
+        "Curd Vada (Sweet)",
+        "Idly (2) Vada (1) Combo",
+        "Sambar Vada (2 Pcs)",
+        "Medhu Vada (4 Pcs)"
+      ]
+    },
+    {
+      "name": "Special Appetizers",
+      "dishes": [
+        "Tasty Bites",
+        "Podi Idly (14pcs)",
+        "Mysore / Potato Bonda(3)",
+        "Pav Bhajji (Fri – Sun)",
+        "Mix Veg Parotta",
+        "Kaima Idly",
+        "Channa Batura"
+      ]
+    },
+    {
+      "name": "Bajji Corner",
+      "dishes": [
+        "Potato Bajji (4)",
+        "Onion Bajji (4)",
+        "Chilli Bajji (2)",
+        "Plaintain Bajji (3)"
+      ]
+    },
+    {
+      "name": "Dosa Corner",
+      "dishes": [
+        "Kara Dosa",
+        "Kara Masala Dosa",
+        "Cheese Dosa",
+        "Cheese Masala Dosa",
+        "Cheese Kara Dosa",
+        "Cheese Kara Masala Dosa",
+        "Podi Cheese Masala Dosa",
+        "Kal Dosa",
+        "Rava Dosa",
+        "Dry Fruit Rava Dosa",
+        "Plain Dosa",
+        "Masala Dosa",
+        "Paper Dosa",
+        "Paper Masala Dosa",
+        "Ghee Paper Dosa",
+        "Ghee Paper Masala Dosa",
+        "Mysore Masala Dosa",
+        "Chole Masala Dosa",
+        "Butter Dosa",
+        "Paneer Dosa",
+        "Dry Fruit Rava Masala Dosa",
+        "Butter Masala Dosa",
+        "Butter Paper Dosa",
+        "Butter Paper Masala Dosa",
+        "Onion Dosa",
+        "Onion Masala Dosa",
+        "Podi Dosa",
+        "Podi Masala Dosa",
+        "Podi Kara Dosa",
+        "Chocolate Dosa",
+        "Rava Masala Dosa",
+        "Onion Rava Dosa",
+        "Onion Rava Masala Dosa",
+        "Onion Rava Paneer Dosa",
+        "Onion Rava Paneer Masala Dosa",
+        "Onion Rava Kara Masala Dosa"
+      ]
+    },
+    {
+      "name": "Chef’s Special Dosa",
+      "dishes": [
+        "Chilli Mushroom Dosa",
+        "Vegetable Masala Dosa",
+        "Palak Paneer Dosa",
+        "Pav Bhaji Dosa",
+        "Coriander Masala Dosa"
+      ]
+    },
+    {
+      "name": "Utthapams",
+      "dishes": [
+        "Plain Utthapam",
+        "Onion Utthapam",
+        "Onion Chilli Utthapam",
+        "Tomato Onion Utthapam",
+        "Tomato Onion Chilli Utthapam",
+        "Podi Vegetable Utthapam",
+        "Cheese Utthapam",
+        "Chocolate Utthapam"
+      ]
+    },
+    {
+      "name": "HSB Signature Dishes",
+      "dishes": [
+        "Saravanaa Special Meals (Thali)",
+        "Saravanaa Special Meals Combo",
+        "Mini Tiffn (No substitution available)",
+        "Quick Meal"
+      ]
+    },
+    {
+      "name": "Rice Corner",
+      "dishes": [
+        "bisibelabath (sambar rice)",
+        "baglabath (yogurt rice)",
+        "special rice of day",
+        "ghee pongal"
+      ]
+    },
+    {
+      "name": "Bread Corner",
+      "dishes": [
+        "Chappathi",
+        "Parotta",
+        "Poori"
+      ]
+    },
+    {
+      "name": "Tandoori / North Indian Curries",
+      "dishes": [
+        "Paneer Butter Masala",
+        "Kadaai Paneer",
+        "Mutter Paneer",
+        "Palak Paneer",
+        "Baingan Bharta",
+        "Aloo Gobi Masala",
+        "Aloo Gobi Fry",
+        "Aloo Pepper Fry",
+        "Gobi Mutter",
+        "Gobi Masala",
+        "Vegetable Butter Masala",
+        "Palak Mutter",
+        "Vegetable Kofta",
+        "Gobi 65",
+        "Aloo Capsicum Masala",
+        "Palak",
+        "Dhal Butter Fry",
+        "Malai Kofta"
+      ],
+      "note": "Served after 6:00 PM"
+    },
+    {
+      "name": "Chinese Appetizers",
+      "dishes": [
+        "Chilli Mushroom",
+        "Paneer Mushroom Fry",
+        "Paneer Gobi Fry",
+        "Gobi 65",
+        "Chilli Gobi Fry",
+        "Gobi Manchurian Dry",
+        "Fried Mushroom Dry",
+        "Paneer Manchurian Dry"
+      ],
+      "note": "Served after 6:00 PM"
+    },
+    {
+      "name": "Clay Pot",
+      "dishes": [
+        "Plain Naan",
+        "Garlic Naan",
+        "Stuffed Naan",
+        "Butter Naan",
+        "Paneer Naan",
+        "Plain Kulcha",
+        "Onion Kulcha",
+        "Pudina Paratha",
+        "Tandoor Paratha",
+        "Stuffed Paratha",
+        "Methi Paratha",
+        "Tandoori Roti",
+        "Stuffed Kulcha",
+        "Bullet Naan"
+      ]
+    },
+    {
+      "name": "Rice Harvest",
+      "dishes": [
+        "Vegetable Biriyani",
+        "Paneer Biriyani",
+        "Mushroom Biriyani",
+        "Peas Pulao",
+        "Cashewnut Pulao",
+        "Vegetable Pulao",
+        "Paneer Pulao",
+        "Mushroom Pulao",
+        "Jeera Pulao",
+        "Vegetable / Mushroom Fried Rice",
+        "Paneer / Schezwan Vegetable / Schezwan Mushroom Fried Rice"
+      ]
+    },
+    {
+      "name": "Sweet Corner",
+      "dishes": [
+        "Gulab Jamun (2pcs)",
+        "Rasamalai (2pcs)",
+        "Rava Kesari",
+        "Payasam"
+      ]
+    },
+    {
+      "name": "Beverages",
+      "dishes": [
+        "Special Madras Coffee",
+        "Masala Chai",
+        "Salt Lassi",
+        "Sweet Lassi",
+        "Mango Lassi"
+      ]
+    }
+  ]
+}

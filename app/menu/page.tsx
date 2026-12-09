@@ -1,9 +1,21 @@
-import { Banner } from "../../components/ui";
-import { BranchSelector } from "../../components/branches";
-import { MenuCategories } from "../../components/menu";
+import Image from "next/image";
+import { BranchMenu } from "../../components/branch-menu";
 import { branches } from "../../content/branches";
-import { dishes } from "../../content/site";
+import menus from "../../content/branch-menus.json";
+import "./menu-editorial.css";
+
 export const metadata = { title: "Menu" };
-export default function Page() { return <><Banner label="Vegetarian menu" title="Flavours worth coming home for" intro="From crisp dosas and soft idlis to South Indian thalis and filter coffee." />
-<section className="container section"><h2>Menus by location</h2><BranchSelector branches={branches} mode="menu" /></section>
-<section className="section feature"><div className="container"><h2>Explore signature dishes</h2><p>Check your branch menu for current availability and prices.</p><MenuCategories items={dishes} /></div></section></>; }
+
+export default function Page() {
+  return <>
+    <section className="menu-page-hero page-hero" aria-labelledby="menu-page-title">
+      <Image src="/media/home/menu-page-hero.webp" alt="Dosa, idli, vada, rice and South Indian accompaniments on a banana leaf" fill sizes="100vw" preload />
+      <div className="container menu-page-hero-copy">
+        <p className="eyebrow">Our Menu</p>
+        <h1 id="menu-page-title">South Indian Favourites,<br />Made Fresh.</h1>
+        <p>Explore crisp dosas, comforting tiffin and vegetarian favourites.</p>
+      </div>
+    </section>
+    <BranchMenu branches={branches} menus={menus} />
+  </>;
+}

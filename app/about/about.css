@@ -60,7 +60,7 @@
 .about-section-intro h2 {text-wrap:balance;}
 .about-section-intro h2 span {color:#486c15;}
 .about-section-intro > p:last-child {max-width:54ch;margin:1.25rem auto 0;}
-.about-services .about-card-grid {max-width:64rem;gap:.7rem;margin:2.65rem auto 0;}
+.about-services .about-card-grid {gap:.7rem;margin:2.65rem auto 0;}
 .about-service-card {display:grid;grid-template-rows:1fr auto;min-height:clamp(26rem,37vw,33rem);position:relative;isolation:isolate;overflow:hidden;border-radius:.4rem;padding:.8rem;color:#fff5e5;}
 .about-service-card img {z-index:-2;transition:transform 260ms;}
 .about-service-card:hover img {transform:scale(1.05);}
@@ -91,12 +91,10 @@
 .about-stats {display:flex;justify-content:center;flex-wrap:wrap;gap:1rem 3rem;margin:1.35rem 0 0;text-align:center;}
 .about-stats strong {display:block;color:#efd396;font:700 2.65rem/1 var(--font-heading),Georgia,serif;}
 @media(prefers-reduced-motion:no-preference) {
-  .about-hero>img {animation:about-zoom 1100ms ease-out both;}
   .about-hero h1 span,.about-hero-copy>p:last-child,.legacy-copy {animation:about-rise 660ms ease-out both;}
   .about-hero h1 span + span {animation-delay:80ms;}
   .about-hero-copy>p:last-child {animation-delay:140ms;}
 }
-@keyframes about-zoom {from{transform:scale(1.04)}to{transform:scale(1)}}
 @keyframes about-rise {from{opacity:.2;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:760px){.about-story,.about-card-grid{grid-template-columns:1fr}.about-service-card{min-height:25rem}}
 

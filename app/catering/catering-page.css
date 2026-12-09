@@ -1,0 +1,52 @@
+.catering-page {--event-green:#123e2b;--event-ivory:#faf3e6;--event-brass:#a16d29;color:#26231d;background:var(--event-ivory);}
+.catering-page :is(#catering-services,#enquiry) {scroll-margin-top:7rem;}
+.catering-page-hero,.catering-kitchen {position:relative;isolation:isolate;display:grid;overflow:hidden;background:#392d1c;color:#fff2d9;}
+.catering-page-hero {align-items:end;min-height:clamp(24rem,35vw,39rem);}
+.catering-page-hero>img,.catering-kitchen>img {object-fit:cover;z-index:-2;}
+.catering-page-hero::after,.catering-kitchen::after {content:"";position:absolute;inset:0;z-index:-1;}
+.catering-page-hero::after {background:linear-gradient(0deg,#3b2b1bdc,transparent 65%),linear-gradient(75deg,#21190dbb,transparent 64%);}
+.catering-hero-copy {padding:4rem 0 clamp(2.65rem,5.5vw,5.5rem);}
+.catering-hero-copy .eyebrow {color:#f0cb8e;letter-spacing:.2em;}
+.catering-hero-copy h1 {max-width:25ch;font-size:clamp(2.65rem,4.35vw,4.5rem);line-height:.93;margin:.65rem 0 1.3rem;}
+.catering-page .button {gap:.5rem;}
+.catering-service-section,.catering-enquiry-section {padding-block:var(--section-space);}
+.catering-service-section {background:radial-gradient(ellipse at 46% 20%,#fffaf0,#f5ead8);}
+.catering-service-layout {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(2rem,6vw,6rem);align-items:center;}
+.catering-service-cards {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;list-style:none;margin:0;padding:0 0 1.4rem;}
+.catering-service-cards li {border-radius:1.55rem;background:#fffaf0;color:var(--event-green);text-align:center;padding:clamp(1rem,2.4vw,1.6rem) .7rem;box-shadow:0 9px 18px #553d2820;}
+.catering-service-cards li:nth-child(odd) {translate:0 1.4rem;}
+.catering-service-cards li:nth-child(2) {background:#154d36;color:#fff2d9;}
+.catering-service-cards h3 {color:inherit;font-size:clamp(1.2rem,2.1vw,1.8rem);margin:0;}
+.catering-service-cards h3::after {content:"";display:block;width:2rem;margin:.65rem auto;border-top:2px solid #b98747;}
+.catering-service-cards p {font-size:.9rem;line-height:1.4;margin:0 auto;max-width:22ch;}
+.catering-page :is(.catering-service-copy,.catering-plan-copy,.catering-enquiry-card) h2 {color:var(--event-green);}
+.catering-service-copy p + p {margin-top:1rem;}
+.catering-green-action,.catering-gold-action {margin-top:1.15rem;}
+.catering-kitchen {min-height:clamp(20rem,29vw,28rem);place-items:center;text-align:center;}
+.catering-kitchen::after {background:radial-gradient(ellipse at center,#102016a8 15%,transparent 76%);}
+.catering-kitchen-copy {padding:3rem 0;}
+.catering-kitchen h2 {color:inherit;}
+.catering-kitchen p {max-width:37ch;margin:auto;font-size:clamp(1.1rem,2vw,1.43rem);}
+.catering-enquiry-layout {display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.35fr);gap:clamp(1.5rem,4vw,4rem);align-items:start;}
+.catering-plan-copy h3 {margin:1.3rem 0 1rem;color:var(--event-green);font-size:clamp(1.45rem,2.6vw,2.05rem);}
+.catering-plan-copy img {width:100%;height:auto;aspect-ratio:1.45;object-fit:cover;border-radius:.4rem;}
+.catering-enquiry-card {padding:clamp(1.1rem,3vw,2.25rem);background:#fffdf9;border:1px solid #bfae90;border-radius:.65rem;box-shadow:0 8px 24px #58412914;}
+.catering-enquiry-card input,.catering-enquiry-card select,.catering-enquiry-card textarea {background:#fffdf9;border-color:#ac9d86;}
+.catering-enquiry-card button.button {width:100%;justify-content:center;}
+@media(max-width:760px) {
+ .catering-service-layout,.catering-enquiry-layout {grid-template-columns:1fr;}
+ .catering-service-copy {grid-row:1;}
+ .catering-page-hero>img {object-position:65% center;}
+ .catering-page-hero::after {background:linear-gradient(0deg,#251b12f0,#251b1280 45%,transparent 85%);}
+}
+
+.catering-service-section {position:relative;isolation:isolate;overflow:hidden;}
+.catering-service-section::after {content:"";position:absolute;z-index:-2;inset:auto -5% -5rem;height:10rem;border-radius:50%;background:#f0e2ca7d;rotate:-4deg;}
+.catering-corner {position:absolute;z-index:-1;width:clamp(5rem,13vw,12rem);height:auto;pointer-events:none;}
+.catering-corner-leaf {top:0;left:0;translate:-23% -24%;}
+.catering-corner-spices {bottom:0;right:0;translate:27% 31%;}
+.catering-hero-copy,.catering-kitchen-copy {max-width:72rem;}
+.catering-hero-copy {padding-block:3.3rem clamp(2.5rem,4.5vw,4rem);}
+.catering-service-icon {display:block;width:clamp(2.6rem,6vw,4.5rem);height:3.5rem;object-fit:contain;margin:0 auto .45rem;}
+.catering-service-cards li:nth-child(2) .catering-service-icon {filter:brightness(1.65) saturate(.75);}
+.catering-enquiry-card button.button {width:auto;}

@@ -1,0 +1,104 @@
+.contact-hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: end;
+  min-height: clamp(29rem, 46.8vw, 51rem);
+  overflow: hidden;
+  background: #342619;
+  color: #fff3de;
+}
+
+.contact-hero > img {
+  z-index: -3;
+  object-fit: cover;
+  object-position: 58% center;
+}
+
+.contact-hero::before,
+.contact-hero::after {
+  position: absolute;
+  pointer-events: none;
+  content: "";
+}
+
+.contact-hero::before {
+  z-index: -2;
+  inset: auto 0 0;
+  height: 23%;
+  backdrop-filter: blur(12px);
+  mask-image: linear-gradient(transparent, #000);
+}
+
+.contact-hero::after {
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(0deg, #89623ce6, transparent 36%),
+    radial-gradient(ellipse at 5% 88%, #19190af2, #201a0cc9 24%, transparent 66%);
+}
+
+.contact-hero-copy {
+  padding-block: 3rem clamp(2.5rem, 4vw, 4.5rem);
+}
+
+.contact-hero-copy .eyebrow {
+  color: #f4c780;
+  letter-spacing: .21em;
+}
+
+.contact-hero-copy h1 {
+  margin: .65rem 0 .85rem;
+  color: inherit;
+  font-size: clamp(2.75rem, 4.65vw, 5.5rem);
+  line-height: .93;
+}
+
+.contact-hero-copy > p:not(.eyebrow) {
+  font: 600 clamp(1.15rem, 1.85vw, 1.65rem)/1.25 var(--font-heading), Georgia, serif;
+}
+
+.contact-location-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 44px;
+  margin-top: 1.35rem;
+  padding: .6rem 1.35rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  color: inherit;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  transition: background-color 220ms ease;
+}
+
+.contact-location-link:hover {
+  background-color: #fff3de24;
+}
+
+.contact-location-link:focus-visible {
+  outline: 2px solid #f4c780;
+  outline-offset: 4px;
+}
+
+#locations {
+  scroll-margin-top: 7rem;
+}
+
+@media (max-width: 650px) {
+  .contact-hero > img {
+    object-position: 72% top;
+  }
+
+  .contact-hero::after {
+    background: linear-gradient(0deg, #50391ff5, #201a0ccd 28%, transparent 75%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-location-link {
+    transition: none;
+  }
+}

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import type { Branch } from "../content/branches";
 
@@ -29,24 +30,21 @@ export function BranchSelector({ branches, mode }: { branches: Branch[]; mode: "
 }
 
 export function BranchFinder({ branches }: { branches: Branch[] }) {
-  const [query, setQuery] = useState("");
-  const normalize = (value: string) => value.toLowerCase().replace(/[^a-z0-9]/g, "");
-  const matching = branches.filter(branch => normalize(branch.address + branch.province).includes(normalize(query)));
-  return <>
-    <label className="search">Search by city, area or postal code
-      <input type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="e.g. Scarborough or V4C 6R4" />
-    </label>
-    <p className="sr-only" role="status">{matching.length} locations found</p>
-    {matching.length === 0 && <p>No locations match your search.</p>}
-    <div className="card-grid">{matching.map(branch => <article className="card" key={branch.id}>
-      <p className="eyebrow">{branch.province}</p><h3>{branch.name}</h3>
-      <p>{branch.address}</p>
-      <ul className="hours">{branch.hours.map(hours => <li key={hours}>{hours}</li>)}</ul>
-      <div className="actions">
-        <a className="text-link" href={"tel:+1" + branch.phone}>{branch.phone}</a>
-        <a className="text-link" href={"https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(branch.address)}>Directions</a>
-        <a className="text-link" href={branch.menuUrl}>Menu</a>
-      </div>
-    </article>)}</div>
-  </>;
+  return <div className="contact-location-layout">
+    <figure className="contact-location-photo">
+      <Image src="/media/home/contact-storefront.webp" alt="Saravanaa Bhavan storefront with red signage and a glass façade" fill sizes="(max-width: 760px) 92vw, (max-width: 1200px) 50vw, 640px" />
+    </figure>
+    <div className="contact-location-list" role="region" aria-label="Canadian restaurants" tabIndex={0}>
+      {branches.map(branch => <article className="contact-branch-card" key={branch.id}>
+        <h3>{branch.name}{branch.id === "delta" ? ", BC" : ""}</h3>
+        <address>{branch.address}</address>
+        <ul className="hours">{branch.hours.map(hours => <li key={hours}>{hours}</li>)}</ul>
+        <div className="contact-branch-actions">
+          <a href={"https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(branch.address)}>Get Directions</a>
+          <a href={"tel:+1" + branch.phone}>Call {branch.phone}</a>
+          <a href={branch.menuUrl}>Menu</a>
+        </div>
+      </article>)}
+    </div>
+  </div>;
 }

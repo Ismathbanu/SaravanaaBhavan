@@ -1,5 +1,5 @@
 .home { --home-green: #42690c; --paper: #ffffff; --soft-paper: #f6f7f2; overflow: clip; }
-.home-section { padding-block: clamp(4rem, 8vw, 8rem); }
+.home-section { padding-block: var(--section-space); }
 .home h2 { color: var(--home-green); text-wrap: balance; margin-bottom: 1.25rem; }
 .home .eyebrow { letter-spacing: .17em; font-size: .8rem; }
 .home p { text-wrap: pretty; }
@@ -13,7 +13,7 @@
 
 .home-hero { display: grid; align-items: center; min-height: clamp(38rem, calc(100svh - 7rem), 68rem); position: relative; isolation: isolate; color: #fff5e5; background: #20170f; }
 .home-hero-art, .hero-wash { position: absolute; inset: 0; overflow: hidden; }
-.home-hero-art img { object-fit: cover; object-position: 62% center; animation: thali-arrive 1100ms cubic-bezier(.16,.7,.27,1) both; }
+.home-hero-art img { object-fit: cover; object-position: 62% center; }
 .hero-wash { background: linear-gradient(90deg,#1a120de8 0%,#1a120dc2 27%,#1a120d52 50%,transparent 77%),linear-gradient(0deg,#1a120d67,transparent 35%); }
 .home-hero-inner { position: relative; padding-block: 5rem 6rem; }
 .home-hero-inner .eyebrow { color: #f2cf88; }
@@ -36,7 +36,6 @@
 .corner-bottom { bottom: 1.5rem; left: 2%; border-width: 0 0 1px 1px; transform: rotate(180deg); }
 .hero-scroll { position: absolute; left: 50%; translate: -50% 0; bottom: 1.3rem; width: 44px; height: 44px; border: 1px solid #fff5e596; border-radius: 50%; display: grid; place-items: center; }
 .hero-scroll span { width: .55rem; height: .55rem; border: solid #fff5e5; border-width: 0 1px 1px 0; rotate: 45deg; animation: scroll-cue 1000ms ease 720ms 2; }
-@keyframes thali-arrive { from { transform: scale(1); } to { transform: scale(1.055); } }
 @keyframes rise-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes scroll-cue { 50% { translate: 0 .3rem; } }
 
